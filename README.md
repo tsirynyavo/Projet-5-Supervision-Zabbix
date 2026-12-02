@@ -30,37 +30,37 @@ Mise en place d'un serveur de supervision **Zabbix 7.0** sur Ubuntu Server. Ce s
 
 **1. Configuration IP du serveur Ubuntu Zabbix**
 
-![IP Ubuntu Zabbix](./screenshots/01-ubuntu-zabbix-ip.png)
+![IP Ubuntu Zabbix](./screenshots/01-ubuntu-zabbix-ip.PNG)
 
 **2. Statut du serveur Zabbix (service actif)**
 
-![Zabbix Server Running](./screenshots/02-zabbix-server-running.png)
+![Zabbix Server Running](./screenshots/02-zabbix-server-running.PNG)
 
 **3. Interface Web Zabbix (Dashboard)**
 
-![Dashboard Zabbix](./screenshots/03-zabbix-dashboard.png)
+![Dashboard Zabbix](./screenshots/03-zabbix-dashboard.PNG)
 
 **4. Ajout de l'hôte Windows Server dans Zabbix**
 
-![Ajout Hôte](./screenshots/04-zabbix-add-host.png)
+![Ajout Hôte](./screenshots/04-zabbix-add-host.PNG)
 
 **5. Remontée des données (Latest data)**
 
-![Latest Data](./screenshots/05-zabbix-latest-data.png)
+![Latest Data](./screenshots/05-zabbix-latest-data.PNG)
 
 **6. Configuration du déclencheur (Trigger CPU > 80 %)**
 
-![Trigger CPU](./screenshots/06-zabbix-trigger.png)
+![Trigger CPU](./screenshots/06-zabbix-trigger.PNG)
 
 Expression utilisée : `avg(/Windows-Server-AD/system.cpu.util,1m)>80`
 
 **7. Simulation de panne : CPU du Windows Server à 100 %**
 
-![CPU Windows Server](./screenshots/07a-windows-cpu-100.png)
+![CPU Windows Server](./screenshots/07a-windows-cpu-100.PNG)
 
 **7 bis. Alerte de problème générée dans Zabbix**
 
-![Alerte CPU](./screenshots/07-zabbix-problem-alert.png)
+![Alerte CPU](./screenshots/07-zabbix-problem-alert.PNG)
 
 ## 🏁 Récapatulation des competences que j'ai acquise
 * Déployer une stack de supervision complète (Zabbix + MySQL + Apache + PHP).
